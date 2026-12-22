@@ -1,0 +1,46 @@
+# 内容存储的位置
+backend:
+  name: git-gateway
+  repo: joyarkdev/pocket-aaa-docs
+  branch: main # Branch to update (optional; defaults to master)
+
+media_folder: "docs/.vuepress/public/images"
+public_folder: "/images"
+
+collections: # A list of collections the CMS should be able to edit
+  - name: "terms" # Used in routes, ie.: /admin/collections/:slug/edit
+    label: "Terms" # Used in the UI, ie.: "New Post"
+    folder: "docs/Terms" # The path to the folder where the documents are stored
+    create: true # Allow users to create new documents in this collection
+    slug: "{{slug}}"
+    fields: # The fields each document in this collection have
+      - {label: "Title", name: "title", widget: "string", tagname: "h1"}
+      - {label: "Body", name: "body", widget: "markdown"}
+      - {label: "Publish Date", name: "date", widget: "datetime", format: "YYYY-MM-DD hh:mm:ss"}
+  - name: "terms-zh" # Used in routes, ie.: /admin/collections/:slug/edit
+    label: "Terms(中文)" # Used in the UI, ie.: "New Post"
+    folder: "docs/zh/Terms" # The path to the folder where the documents are stored
+    create: true # Allow users to create new documents in this collection
+    slug: "{{slug}}"
+    fields: # The fields each document in this collection have
+      - {label: "Title", name: "title", widget: "string", tagname: "h1"}
+      - {label: "Body", name: "body", widget: "markdown"}
+      - {label: "Publish Date", name: "date", widget: "datetime", format: "YYYY-MM-DD hh:mm:ss"}
+  - name: "developers" # Used in routes, ie.: /admin/collections/:slug/edit
+    label: "Developers" # Used in the UI, ie.: "New Post"
+    folder: "docs/Developers" # The path to the folder where the documents are stored
+    create: true # Allow users to create new documents in this collection
+    slug: "{{slug}}"
+    fields: # The fields each document in this collection have
+      - {label: "Title", name: "title", widget: "string", tagname: "h1"}
+      - {label: "Body", name: "body", widget: "markdown"}
+      - {label: "Publish Date", name: "date", widget: "datetime", format: "YYYY-MM-DD hh:mm:ss"}
+  - name: "developers-zh" # Used in routes, ie.: /admin/collections/:slug/edit
+    label: "Developers(中文)" # Used in the UI, ie.: "New Post"
+    folder: "docs/zh/Developers" # The path to the folder where the documents are stored
+    create: true # Allow users to create new documents in this collection
+    slug: "{{slug}}"
+    fields: # The fields each document in this collection have
+      - {label: "Title", name: "title", widget: "string", tagname: "h1"}
+      - {label: "Body", name: "body", widget: "markdown"}
+      - {label: "Publish Date", name: "date", widget: "datetime", format: "YYYY-MM-DD hh:mm:ss"}
