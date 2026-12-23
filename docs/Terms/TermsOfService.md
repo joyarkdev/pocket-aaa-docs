@@ -13,7 +13,7 @@ Please read the following terms of use thoroughly. By accessing or using the Pro
 
    1. The capitalized terms used in these Terms of Use shall have the following meaning: 
 
-      1. Provider - an entity providing access to the Product, that is Jollystart Global Pte. Ltd.  
+      1. Provider - an entity providing access to the Product, that is PocketAAA Global Pte. Ltd.  
       2. Product - utility software in accordance with these Terms of Use, which is a client remote desktop through which Users can, among other things, access all already installed programs and games, enjoy videos and music stored on User's computer or play PC games and all the Flash games.
       3. Terms of Use - this document, specifying the terms and conditions of the use of the Product as well as the rights and obligations of Users and the Provider. The Terms of Use constitute a binding agreement between a User and the Provider, with respect to the User's use of the Product. 
       4. User - an individual who has reached the age of majority in his/her jurisdiction, with a full capacity to enter into legal transactions, acting on his/her own behalf, which makes use of the Product in accordance with the Terms of Use. On providing services by electronic means the Provider hereby establishes the following Terms of Use.

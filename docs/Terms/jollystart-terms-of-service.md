@@ -1,12 +1,12 @@
 ---
-title: JollyStart terms of service
+title: PocketAAA terms of service
 date: 2022-08-10 10:26:47
 ---
 Please read the following terms of use thoroughly. By accessing or using the Product (as defined below), you hereby agree to be bound contractually by and firmly adhere to these terms of use, as it may be amended or supplemented from time to time. If you do not accept these Terms of Use, you may not use the Product.
 
 1. General Provisions
    1. The capitalized terms used in these Terms of Use shall have the following meaning: 
-      1. Provider - an entity providing access to the Product, that is JOLLYSTART GLOBAL PTE.LTD. 
+      1. Provider - an entity providing access to the Product, that is PocketAAA GLOBAL PTE.LTD. 
       1. Product - utility software in accordance with these Terms of Use, which is a gaming community through which Users can, among other things, publish articles and comments related to the game, or view game tips posted by others, etc.
       1. Terms of Use - this document, specifying the terms and conditions of the use of the Product as well as the rights and obligations of Users and the Provider. The Terms of Use constitute a binding agreement between a User and the Provider, with respect to the User's use of the Product. 
       1. User - an individual who has reached the age of majority in his/her jurisdiction, with a full capacity to enter into legal transactions, acting on his/her own behalf, which makes use of the Product in accordance with the Terms of Use. On providing services by electronic means the Provider hereby establishes the following Terms of Use.
@@ -58,7 +58,7 @@ Please read the following terms of use thoroughly. By accessing or using the Pro
 
 1. Complaints
    1. A User has the right to lodge a complaint if the Provider does not fulfil its obligations specified herein or if the Provider fulfils them in a manner contrary to the provisions hereof. 
-   1. A complaint can be lodged through our email address support@JollyStart.com. A complaint should include in particular the problem constituting the basis for a complaint and User identification information (name, e-mail address). 
+   1. A complaint can be lodged through our email address support@pocketaaa.com. A complaint should include in particular the problem constituting the basis for a complaint and User identification information (name, e-mail address). 
    1. The Provider reserves the right to contact Users if further information is required and a User is obliged to supply it promptly. 
    1. Within fourteen (14) working days of receiving User's complaint in proper form the Provider will: 
       1. complete its internal investigation and advise User of its decision; 
@@ -96,6 +96,6 @@ Please read the following terms of use thoroughly. By accessing or using the Pro
       1. to make them clearer. 
    1. If any law regulates a change the Provider decides to make, the Provider can only make the change to the extent permitted by the law. 
    1. If a change is required in the Provider's view to restore or maintain the security of the Product, the change may be made immediately and without prior notice to Users. 
-   1. In case of any modifications, supplements, replacements or other changes of these Terms of Use the User will be informed about them by means of the appropriate announcement posted on this Site's home page. Modifications, supplements, replacements or other changes take effect on the date specified by the Provider, which may not be earlier than fourteen (14) calendar days from the date of the said announcement. The User who does not agree to the modifications, supplements, replacements or other changes of these Terms of Use may terminate the agreement with the Provider and shall forthwith inform the Provider about that by sending the relevant declaration on following email address: support@JollyStart.com. Termination shall become effective upon receiving User's statement but not earlier than on the date of entry into force of the amended Terms of Use. Continued use of this Site after modifications, supplements, replacements or other changes have been effectively made to these Terms of Use indicates User's acceptance of the amended Terms of Use. 
+   1. In case of any modifications, supplements, replacements or other changes of these Terms of Use the User will be informed about them by means of the appropriate announcement posted on this Site's home page. Modifications, supplements, replacements or other changes take effect on the date specified by the Provider, which may not be earlier than fourteen (14) calendar days from the date of the said announcement. The User who does not agree to the modifications, supplements, replacements or other changes of these Terms of Use may terminate the agreement with the Provider and shall forthwith inform the Provider about that by sending the relevant declaration on following email address: support@pocketaaa.com. Termination shall become effective upon receiving User's statement but not earlier than on the date of entry into force of the amended Terms of Use. Continued use of this Site after modifications, supplements, replacements or other changes have been effectively made to these Terms of Use indicates User's acceptance of the amended Terms of Use. 
    1. Neither party to this agreement may assign or transfer any of their rights or obligations under the agreement without the prior consent of the other. If undertaken pursuant to a merger, reorganization or restructuring involving the Provider, or the sale of its business by the Provider, the Provider may, by notice to a User, transfer or assign its rights, or novate its rights and obligations, under these Terms of Use and the User will be deemed to have consented to such transfer, assignment or novation. 
-   1. If you have any queries regarding or comments on these Terms of Use, please contact us via support@jollystart.com.
+   1. If you have any queries regarding or comments on these Terms of Use, please contact us via support@pocketaaa.com.
