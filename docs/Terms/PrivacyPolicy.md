@@ -2,7 +2,7 @@
 lang: en-US
 title: Privacy Policy
 description: Privacy Policy
-date: 2022-05-25 05:09:29
+date: 2026-12-23 05:09:29
 ---
 # Privacy Policy
 
