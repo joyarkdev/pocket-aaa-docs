@@ -13,8 +13,10 @@ renlikang@dalongyun.com
 ***
 + **免登陆对接**  
 >若产品对接内含有“免登陆”需求时，需要按照如下操作进行对接：   
-> 1.业务前端会在访问合作产品的URL后方拼接三项参数（openid、channel_name、merchant），范例：http://yourdomian.com?openid=ajjdsaiewq&channel_name=joyark_android&merchant=joyark  
-> 其中“ajjdsaiewq”为openid；“joyark_android”channel_name；“joyark”为merchant  
+> 1.业务前端会在访问合作产品的 URL 后方拼接三项参数（openid、channel_name、merchant），范例 `https://partner.example.com/?openid=example-user&channel_name=example-channel&merchant=example-merchant`。
+>
+> 示例值请替换为对接时分配的 openid、channel_name 和 merchant。
+>
 > 2.“openid”需要作为用户唯一标识，绑定用户游戏身份。  
 > 3.“channel_name、merchant”为内部鉴权参数，需要在创建“充值订单”时，与“openid”一并提交
 
@@ -208,12 +210,12 @@ fQIDAQAB
 ### **创建订单**
 ***
 
-+ **请求url**
++ **请求 URL**（使用 PocketAAA 提供的环境地址。下表域名仅作示例。）
 
 |    环境    |                                  请求URL                                  | 
 |:--------:|:-----------------------------------------------------------------------:|
-| 测试环境 |  https://developapidev.joyark.com/en/pay-center/recharge-order/create   |
-| 生产环境 |     https://api-game.joyark.com/en/pay-center/recharge-order/create     |
+| 测试环境 |  https://staging-api.example.com/en/pay-center/recharge-order/create   |
+| 生产环境 |     https://api.example.com/en/pay-center/recharge-order/create     |
 
 + **请求方式**
 >Post
@@ -295,7 +297,7 @@ fQIDAQAB
 {
     "code": 200,
     "data": {
-        "url": "https://cashier-n-uat.payermax.com/index.html#/cashier/home?merchantId=010113835116808&merchantAppId=95aff0f7ffe445e5a5fad276d88c79a1&tradeToken=TOKEN202210270000381115&language=en&token=4334dca7036b4c88909bfd937910da6d&frontCallbackUrl=https%3A%2F%2Fdevelopapidev.joyark.com%2Fen%2Fpay-center%2Forder%2Freturn%3FreturnUrl%3Dhttps%3A%2F%2Fwebdev.bifrost.com%2Fv1%2Fpay%2FpayerMaxNotify%26payStatus%3D1&version=1.0",
+        "url": "https://cashier-n-uat.payermax.com/index.html#/cashier/home?merchantId=010113835116808&merchantAppId=95aff0f7ffe445e5a5fad276d88c79a1&tradeToken=TOKEN202210270000381115&language=en&token=4334dca7036b4c88909bfd937910da6d&frontCallbackUrl=https%3A%2F%2Fstaging-api.example.com%2Fen%2Fpay-center%2Forder%2Freturn%3FreturnUrl%3Dhttps%3A%2F%2Fwebdev.bifrost.com%2Fv1%2Fpay%2FpayerMaxNotify%26payStatus%3D1&version=1.0",
         "orderNo": "443.PA.20221027-20151109-10982861-08710506-2290",
         "thirdOrderSign": "003202210270851172290"
     },
@@ -308,12 +310,12 @@ fQIDAQAB
 ### **查询订单**
 ***
 
-+ **请求url**
++ **请求 URL**（使用 PocketAAA 提供的环境地址。下表域名仅作示例。）
 
 |    环境    |                                 请求URL                                 | 
 |:--------:|:---------------------------------------------------------------------:|
-| 测试环境 |  https://developapidev.joyark.com/en/pay-center/recharge-order/info   |
-| 生产环境 |  https://api-game.joyark.com/en/pay-center/recharge-order/info   |
+| 测试环境 |  https://staging-api.example.com/en/pay-center/recharge-order/info   |
+| 生产环境 |  https://api.example.com/en/pay-center/recharge-order/info   |
 
 + **请求方式**
 >Post

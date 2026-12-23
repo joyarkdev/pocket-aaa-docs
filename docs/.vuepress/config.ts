@@ -1,7 +1,6 @@
 import { defineUserConfig } from 'vuepress'
 import type { DefaultThemeOptions } from 'vuepress'
 import path from 'path';
-import fs from 'fs';
 
 // Static HTML is rendered before Vue mounts. Apply the embedded document theme in
 // the head so the standalone navigation never has a chance to paint in the app.
@@ -71,61 +70,15 @@ html[data-pa-embedded][data-pa-hide-nav] .theme-default-content {
 }
 `;
 
-// 自动获取侧边栏
-function readFileList(dir, filesList = [], isChild = false) {
-  const pathDir = `./docs/${dir}`
-  let files = fs.readdirSync(pathDir);
-  files.forEach((item, index) => {
-    const fullPath = path.join(pathDir, item);
-    const stat = fs.statSync(fullPath);
-    // 是否还有子目录
-    const noList = ['docs/.vuepress', 'docs/.DS_Store', 'docs/zh']
-    if (stat.isDirectory() && !noList.includes(fullPath)) {
-      const link = fullPath.replace(`docs`, '')
-      filesList.push({
-        text: path.basename(fullPath),
-        link,
-        children: []
-      })
-      readFileList(path.join(dir, item), filesList, true)
-    } else {
-      const name = path.extname(fullPath)
-      const noHome = path.basename(fullPath) != 'README.md'
-      if (name == '.md' && noHome) {
-        const link = fullPath.replace(`docs`, '')
-        const sidebar = {
-          text: path.basename(fullPath, path.extname(fullPath)),
-          link,
-        }
-        if (isChild) {
-
-          const len = filesList.length - 1;
-          if (filesList[len].children) {
-            if (index == 0) {
-              filesList[len].link = link
-            }
-            filesList[len].children.push(link)
-          }
-        } else {
-          filesList.push(link)
-        }
-      }
-
-    }
-  })
-
-  return filesList;
-}
-
 export default defineUserConfig<DefaultThemeOptions>({
   // 站点配置
   lang: 'en-US',
-  title: 'Joyark docs',
-  description: 'docs work',
+  title: 'PocketAAA Docs',
+  description: 'Terms, privacy, and support for PocketAAA.',
   head: [
     ['script', {}, embeddedThemeScript],
     ['style', {}, embeddedThemeStyle],
-    ['link', { rel: 'icon', href: '/images/logo.png' }],
+    ['link', { rel: 'icon', type: 'image/svg+xml', href: '/images/pocketaaa-favicon.svg' }],
     ['base', { target: '_parent' }]
   ],
   // VuePress beta.32 can bundle these identity helpers after their first use in
@@ -153,30 +106,60 @@ export default defineUserConfig<DefaultThemeOptions>({
     // 作为特例，默认语言可以使用 '/' 作为其路径。
     '/': {
       lang: 'en-US',
-      title: 'Joyark docs',
+      title: 'PocketAAA Docs',
     },
     '/zh/': {
       lang: 'zh-CN',
-      title: 'Joyark docs',
+      title: 'PocketAAA 文档',
+      description: 'PocketAAA 服务条款、隐私与支持。',
     },
   },
   theme: path.resolve(__dirname, './theme/index.ts'),
   // 主题配置
   themeConfig: {
     displayAllHeaders: true,
-    logo: '/images/logo.png',
+    logo: '/images/pocketaaa-mark-copper.svg',
     locales: {
       '/': {
         selectLanguageName: 'English',
         contributors: false,
-        sidebar: readFileList('')
+        sidebar: [
+          {
+            text: 'Terms',
+            children: [
+              '/Terms/TermsOfService.md',
+              '/Terms/PrivacyPolicy.md',
+              '/Terms/DataDeletionInformation.md',
+              '/Terms/terms-apply.md',
+            ],
+          },
+          {
+            text: 'iOS',
+            children: [
+              '/Terms/pocketaaa-terms-of-service-ios.md',
+              '/Terms/pocketaaa-privacy-policy-ios.md',
+            ],
+          },
+          '/Terms/about-pocketaaa.md',
+          '/Terms/technical-support.md',
+        ],
       },
       '/zh/': {
         selectLanguageName: '简体中文',
         selectLanguageText: '选择语言',
         lastUpdatedText: '上次更新',
         contributors: false,
-        sidebar: readFileList('zh/')
+        sidebar: [
+          {
+            text: '条款与隐私',
+            children: [
+              '/zh/Terms/TermsOfService.md',
+              '/zh/Terms/PrivacyPolicy.md',
+              '/zh/Terms/DataDeletionInformation.md',
+            ],
+          },
+          '/zh/Developers/rest-api.md',
+        ],
       },
     },
   },

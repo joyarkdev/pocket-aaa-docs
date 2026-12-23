@@ -2,8 +2,10 @@
 sidebar: false
 pageClass: home
 home: true
-heroImage: /images/logo.png
-heroAlt: 'docs'
+heroImage: /images/pocketaaa-mark-copper.svg
+heroAlt: PocketAAA logo
+heroText: PocketAAA
+tagline: Terms, privacy, and support
 actions:
   - text: Terms of service
     link: /Terms/TermsOfService.md

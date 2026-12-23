@@ -1,8 +1,8 @@
 ---
-title: Terms apply
+title: Subscription Terms
 date: 2022-06-09 03:35:34
 ---
-PocketAAA subscribes Terms apply
+PocketAAA Subscription Terms
 
 **Introduction**
 

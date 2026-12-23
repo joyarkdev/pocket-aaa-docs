@@ -2,8 +2,10 @@
 sidebar: false
 pageClass: home
 home: true
-heroImage: /images/logo.png
-heroAlt: 'docs'
+heroImage: /images/pocketaaa-mark-copper.svg
+heroAlt: PocketAAA 标志
+heroText: PocketAAA
+tagline: 服务条款、隐私与支持
 actions:
   - text: 服务条款
     link: /zh/Terms/TermsOfService.md

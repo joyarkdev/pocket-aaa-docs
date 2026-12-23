@@ -6,10 +6,10 @@ Technical Support
 
 If you have any questions, you can choose any of the following ways to contact us.
 
-Email：support@joyark.com
+Email：support@pocketaaa.com
 
 TEL：+65 31593422
 
 PC：369977
 
-Thank you for your support of JoyArk!
+Thank you for your support of PocketAAA!
