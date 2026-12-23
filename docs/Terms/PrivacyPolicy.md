@@ -11,7 +11,7 @@ date: 2026-12-23 05:09:29
    1.1. PocketAAA Global Pte. Ltd.  is committed to building the best free apps for global players. This Service is provided by PocketAAA Global Pte. Ltd.  and intended for use as is. This page is used to inform visitors regarding our policies with the collection, use, and disclosure of Personal Information if anyone decided to use our Services. If you choose to use our Services, then you agree to the collection and use of information in relation to this policy. The Personal Information that we collect is used for providing and improving Services. We will not use or share your information with anyone except as described in this Privacy Policy. The terms used in this Privacy Policy have the same meanings as in our Terms and Conditions, which is accessible in app unless otherwise defined in this Privacy Policy.
 2. Information Collection
 
-   2.1. When you register a JoyArk account with us, we may require you to provide us with certain personally identifiable information, including but not limited to SMS, Name, Mobile Number, Email Address, Facebook ID, and any other data which you supply us via our Services.
+   2.1. When you register a PocketAAA account with us, we may require you to provide us with certain personally identifiable information, including but not limited to SMS, Name, Mobile Number, Email Address, Facebook ID, and any other data which you supply us via our Services.
 
    2.2. For a better experience, while using our Services, we may also collect the following information: 
 
@@ -24,23 +24,23 @@ date: 2026-12-23 05:09:29
 
    We will use your information in the following ways:
 
-   3.1. to carry out our obligations arising from any contracts between you and us, like providing access to your JoyArk account, providing you with the games and technical support and in general allowing to use JoyArk Services and its functionalities when you choose to do so f. ex. your JoyArk user profile, chat, forum or cloud saving.
+   3.1. to carry out our obligations arising from any contracts between you and us, like providing access to your PocketAAA account, providing you with the games and technical support and in general allowing to use PocketAAA Services and its functionalities when you choose to do so f. ex. your PocketAAA user profile, chat, forum or cloud saving.
 
-   3.2. to ensure that JoyArk services are presented in the most effective manner for you and for your computer or other device from which you access JoyArk services.
+   3.2. to ensure that PocketAAA services are presented in the most effective manner for you and for your computer or other device from which you access PocketAAA services.
 
-   3.3. to provide you with information, products or services that you request from us and which we feel may interest you - in particular, we may send you newsletters or emails about JoyArk services, special and occasional offers like a welcome offer or provide you with ads, offers and product recommendations on the basis of your purchases or activity on our and third party websites and services (of course, it’s optional and we ask you first for permission to do so);
+   3.3. to provide you with information, products or services that you request from us and which we feel may interest you - in particular, we may send you newsletters or emails about PocketAAA services, special and occasional offers like a welcome offer or provide you with ads, offers and product recommendations on the basis of your purchases or activity on our and third party websites and services (of course, it’s optional and we ask you first for permission to do so);
 
    3.4. to evaluate the effectiveness of our marketing actions and improve the quality of our marketing;
 
-   3.5. to notify you about changes to JoyArk services and our legal documents.
+   3.5. to notify you about changes to PocketAAA services and our legal documents.
 
-   3.6. to improve or modify JoyArk services, ie. based on which games you like, how you play them, reported problems, your suggestions or satisfaction surveys;
+   3.6. to improve or modify PocketAAA services, ie. based on which games you like, how you play them, reported problems, your suggestions or satisfaction surveys;
 
-   3.7. to calculate conversion rates and other elements of JoyArk performance.
+   3.7. to calculate conversion rates and other elements of PocketAAA performance.
 
    3.8. in connection with the services of our Partners, such as payment processors, but only to the extent necessary to provide those services.
 
-   3.9. to create a universal user’s profile based on information about your use of JoyArk Services and other platforms (we’ll rely on data made available when you merge your JoyArk account with your account on other platforms) in order to make our Services even more interesting for you.
+   3.9. to create a universal user’s profile based on information about your use of PocketAAA Services and other platforms (we’ll rely on data made available when you merge your PocketAAA account with your account on other platforms) in order to make our Services even more interesting for you.
 
    3.10. to protect you from an unauthorized use of your account and against fraud;
 
@@ -52,11 +52,11 @@ date: 2026-12-23 05:09:29
 
    4.1. Delete personal data
 
-   If you want to delete your information from this site, please send email to  support@joyark.com, so that we can delete your information from our site manually.
+   If you want to delete your information from this site, please send email to  support@PocketAAA.com, so that we can delete your information from our site manually.
 
    4.2. Receive personal data
 
-   To receive your personal data, please send email to support@joyark.com. We will send you a copy of all your personal data we possess. Also, data will be in a common machine-readable format so that you can use it to pass it on to another data collector of your choice.
+   To receive your personal data, please send email to support@PocketAAA.com. We will send you a copy of all your personal data we possess. Also, data will be in a common machine-readable format so that you can use it to pass it on to another data collector of your choice.
 
    4.3. Edit/Rectify data
 
@@ -121,7 +121,7 @@ date: 2026-12-23 05:09:29
 
 13. Changes to This Privacy Policy
 
-   13.1. We may change this Privacy Policy if we think it is necessary for legal reasons or to reflect changes in JoyArk Services. If so, We will notify you of any changes by posting the new Privacy Policy on this page. We will also update the “Last Updated” date.
+   13.1. We may change this Privacy Policy if we think it is necessary for legal reasons or to reflect changes in PocketAAA Services. If so, We will notify you of any changes by posting the new Privacy Policy on this page. We will also update the “Last Updated” date.
 
    13.2. Once we change the Privacy Policy, It will be effective immediately after we post it online.
 
@@ -133,5 +133,5 @@ date: 2026-12-23 05:09:29
 
 15. Contact Us
 
-    If you have any questions or suggestions about our Terms and Conditions, do not hesitate to contact us via support@joyark.com.
+    If you have any questions or suggestions about our Terms and Conditions, do not hesitate to contact us via support@PocketAAA.com.
 
